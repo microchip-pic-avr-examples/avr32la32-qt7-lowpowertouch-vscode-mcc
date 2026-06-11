@@ -1,0 +1,18 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Launch AVR32LA32_LowPower: default",
+            "type": "mplab-core-da",
+            "request": "launch",
+            "project": "AVR32LA32_LowPower",
+            "configuration": "default",
+            "stopOnEntry": true,
+            "preLaunchTask": "AVR32LA32_LowPower: default - Build",
+            "program": "${workspaceFolder}/out/AVR32LA32_LowPower/default.elf"
+        }
+    ]
+}

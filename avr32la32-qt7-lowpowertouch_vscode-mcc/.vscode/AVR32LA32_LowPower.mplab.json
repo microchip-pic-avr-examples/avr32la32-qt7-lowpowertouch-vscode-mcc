@@ -1,0 +1,91 @@
+{
+    "version": "1.9",
+    "configurations": [
+        {
+            "name": "default",
+            "id": "",
+            "device": "AVR32LA32",
+            "imagePath": "./out/AVR32LA32_LowPower/default.elf",
+            "toolProperties": "default-tool-base",
+            "tool": "PKOB nano",
+            "packs": [
+                {
+                    "name": "AVR-Lx_DFP",
+                    "version": "1.3.46",
+                    "vendor": "Microchip"
+                }
+            ],
+            "fileSet": "default",
+            "toolchain": "default-XC8"
+        }
+    ],
+    "propertyGroups": [
+        {
+            "name": "default-XC8",
+            "type": "toolchain",
+            "provider": "microchip.toolchains:xc8@3.10",
+            "properties": {
+                "compiler.isolate-each-function": true,
+                "compiler.optimization-level": "-O1",
+                "compiler.place-data-into-section": true,
+                "linker.heap-size": "0",
+                "linker.remove-unused-sections": true,
+                "compiler++.isolate-each-function": true,
+                "compiler++.optimization-level": "-O1"
+            }
+        },
+        {
+            "name": "default-tool-base",
+            "type": "tool",
+            "properties": {}
+        }
+    ],
+    "fileSets": [
+        {
+            "name": "default",
+            "files": [
+                {
+                    "include": "**/*",
+                    "exclude": "**/(_build|out|cmake|.vscode)/**/*"
+                },
+                "My_MCC_Config/mcc/mcc_generated_files/system/src/interrupt.c",
+                "My_MCC_Config/mcc/mcc_generated_files/system/interrupt.h",
+                "My_MCC_Config/mcc/mcc_generated_files/system/clock.h",
+                "My_MCC_Config/mcc/mcc_generated_files/system/src/clock.c",
+                "My_MCC_Config/mcc/mcc_generated_files/system/utils/interrupt_avr8.h",
+                "My_MCC_Config/mcc/mcc_generated_files/system/utils/utils.h",
+                "My_MCC_Config/mcc/mcc_generated_files/system/utils/assembler/iar.h",
+                "My_MCC_Config/mcc/mcc_generated_files/system/utils/atomic.h",
+                "My_MCC_Config/mcc/mcc_generated_files/system/src/system.c",
+                "My_MCC_Config/mcc/mcc_generated_files/system/utils/assembler.h",
+                "My_MCC_Config/mcc/mcc_generated_files/system/utils/utils_assert.h",
+                "My_MCC_Config/mcc/mcc_generated_files/system/ccp.h",
+                "My_MCC_Config/mcc/mcc_generated_files/system/config_bits.h",
+                "My_MCC_Config/mcc/mcc_generated_files/system/utils/assembler/gas.h",
+                "My_MCC_Config/mcc/mcc_generated_files/system/protected_io.h",
+                "My_MCC_Config/mcc/mcc_generated_files/system/system.h",
+                "My_MCC_Config/mcc/mcc_generated_files/system/src/config_bits.c",
+                "My_MCC_Config/mcc/mcc_generated_files/system/utils/compiler.h",
+                "My_MCC_Config/mcc/mcc_generated_files/system/src/protected_io.S",
+                "My_MCC_Config/mcc/main.c",
+                "My_MCC_Config/mcc/mcc_generated_files/system/port.h",
+                "My_MCC_Config/mcc/mcc_generated_files/system/pins.h",
+                "My_MCC_Config/mcc/mcc_generated_files/system/src/pins.c",
+                "My_MCC_Config/mcc/mcc_generated_files/timer/src/rtc.c",
+                "My_MCC_Config/mcc/mcc_generated_files/timer/rtc.h",
+                "My_MCC_Config/mcc/mcc_generated_files/touch/libraries/qtm_freq_hop_auto_avr32la_0x0004.X.a",
+                "My_MCC_Config/mcc/mcc_generated_files/touch/include/qtm_common_components_api.h",
+                "My_MCC_Config/mcc/mcc_generated_files/touch/include/qtm_freq_hop_auto_0x0004_api.h",
+                "My_MCC_Config/mcc/mcc_generated_files/touch/example/touch_example.c",
+                "My_MCC_Config/mcc/mcc_generated_files/touch/example/touch_example.h",
+                "My_MCC_Config/mcc/mcc_generated_files/touch/touch.h",
+                "My_MCC_Config/mcc/mcc_generated_files/touch/touch.c",
+                "My_MCC_Config/mcc/mcc_generated_files/touch/include/qtm_acq_avr_la_0x0059_api.h",
+                "My_MCC_Config/mcc/mcc_generated_files/touch/include/touch_api_ptc.h",
+                "My_MCC_Config/mcc/mcc_generated_files/touch/include/qtm_touch_key_0x0002_api.h",
+                "My_MCC_Config/mcc/mcc_generated_files/touch/libraries/qtm_acq_avr32la_0x0059.X.a",
+                "My_MCC_Config/mcc/mcc_generated_files/touch/libraries/qtm_touch_key_avr32la_0x0002.X.a"
+            ]
+        }
+    ]
+}
