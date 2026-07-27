@@ -4,7 +4,7 @@
     "content": {
         "metaDataVersion": "1.3.0",
         "name": "com.microchip.mcu.vscode.project.avr32la32-qt7-lowpowertouch-vscode-mcc",
-        "version": "1.0.0",
+        "version": "1.0.1",
         "displayName": "Low power touch using AVR32LA32 Microcontroller with QT7 Xpro",
         "projectName": "avr32la32-qt7-lowpowertouch-vscode-mcc",
         "shortDescription": "This example demonstrates how to create a low power touch application with AVR32LA32 using melody in visual studio code.",
